@@ -123,6 +123,8 @@ Wazuh successfully correlated the events and triggered custom rule 100100.
 
 The successful alert confirmed that the custom Wazuh rule was functioning as configured under controlled testing conditions.
 
+![Wazuh Custom Detection Alert](screenshots/wazuh-alert-rule-100100.png)
+![Wazuh Custom Detection Alert](screenshots/wazuh-alert-rule-100100-details.png)
 
 ## 5. Windows Event Viewer Investigation
 
@@ -154,6 +156,8 @@ I examined Windows Security Event ID 4625 and inspected its General and XML deta
 - **Logon Type 2:** Indicates an interactive logon attempt.
 - **Authentication Package:** Negotiate is used by Windows to select an authentication method.
 - **Status:** `0xc000006d` indicates a generic logon failure.
+
+  ![Windows Event Viewer Investigation](screenshots/windows-event-4625.png)
 
 The available evidence did not establish that the activity originated from an external attacker.
 
